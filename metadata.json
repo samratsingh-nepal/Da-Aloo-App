@@ -1,0 +1,7 @@
+{
+  "name": "Da Aloo - Mobile Ordering",
+  "description": "A premium mobile-first ordering application for Da Aloo restaurant, featuring a smart menu, location-based delivery tracking, and AI-powered food recommendations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
